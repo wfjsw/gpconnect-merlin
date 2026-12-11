@@ -1,0 +1,3 @@
+#!/bin/sh
+# Called by gpclient (openconnect) on tunnel events; the real logic is in gpvpn/script.py
+exec /jffs/addons/gpvpn/gpvpn.sh script

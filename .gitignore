@@ -1,0 +1,6 @@
+.claude/
+__pycache__/
+*.pyc
+*.invalid
+*.bak-gpvpn-*
+dist/

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Stand-in for upstream's `gpauth` (a GUI/webview helper that cannot run on the router).
+# gpclient runs it for the gateway's own SAML step (GP_AUTH_BINARY); the logic is in gpvpn/gpauth.py
+exec "${GPVPN_CODE:-/jffs/addons/gpvpn}/gpvpn.sh" gpauth "$@"
